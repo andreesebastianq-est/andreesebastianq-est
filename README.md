@@ -1,5 +1,16 @@
+<div align="center">
+  <p>Visitor count</p>
+  <img src="https://profile-counter.glitch.me/andreesebastianq-est/count.svg"/>
+  <br/>
+</div>
+<div>
+  <img src="https://github-readme-stats.vercel.app/api?username=andreesebastianq-est&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andreesebastianq-est&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=andreesebastianq-est&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true"/>
+</div>
+
 # 💫 About Me:
-Como ingeniero electrónico en 2026, utilizo GitHub como una plataforma fundamental para gestionar, desarrollar y compartir proyectos relacionados con la electrónica, la programación y los sistemas digitales. A través del control de versiones, la documentación técnica y la colaboración en repositorios, puedo organizar códigos en lenguajes como VHDL, Python y C++, optimizar diseños electrónicos y contribuir al desarrollo de soluciones tecnológicas innovadoras, promoviendo el trabajo colaborativo y la mejora continua en el ámbito de la ingeniería.
+Como ingeniero electrónico, utilizo GitHub como una plataforma fundamental para gestionar, desarrollar y compartir proyectos relacionados con la electrónica, la programación y los sistemas digitales. A través del control de versiones, la documentación técnica y la colaboración en repositorios, puedo organizar códigos en lenguajes como VHDL, Python y C++, optimizar diseños electrónicos y contribuir al desarrollo de soluciones tecnológicas innovadoras, promoviendo el trabajo colaborativo y la mejora continua en el ámbito de la ingeniería.
 
 
 ## 🌐 Socials:
